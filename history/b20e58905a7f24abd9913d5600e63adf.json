@@ -1,0 +1,19 @@
+{
+  "analysisId": "b20e58905a7f24abd9913d5600e63adf",
+  "userId": "247.32626362373630312d62633465313165662d61366331396164652d3564313562666162",
+  "website": "https://www.prevas.se/",
+  "githubRunId": 47313048050,
+  "status": "in_progress",
+  "conclusion": null,
+  "startedAt": "2026-12-04T10:08:20Z",
+  "completedAt": null,
+  "durationSeconds": null,
+  "overallRating": null,
+  "ratingScale": 5,
+  "tests": [
+    18
+  ],
+  "language": "sv",
+  "reportId": null,
+  "webperfVersion": null
+}
