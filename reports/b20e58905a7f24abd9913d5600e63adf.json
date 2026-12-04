@@ -1,0 +1,86 @@
+{
+  "tests": [
+    {
+      "site_id": 0,
+      "type_of_test": 18,
+      "rating": 5.0,
+      "rating_sec": -1.0,
+      "rating_perf": -1.0,
+      "rating_a11y": 5.0,
+      "rating_stand": -1.0,
+      "date": "2026-12-04T10:12:17.974692",
+      "report": "",
+      "report_sec": "",
+      "report_perf": "",
+      "report_a11y": "- <video>-element måste ha undertexter (https://dequeuniversity.com/rules/axe/4.13/video-caption?application=axeAPI) (notis)\n  Kräver manuell granskning: det automatiska testet kunde inte avgöra om detta är ett problem. Låt någon med kompetens inom tillgänglighet kontrollera det.\n  Webbadress(er) med förbättringspotential:\n  - https://www.prevas.se/\n\n",
+      "report_stand": "",
+      "data": {
+        "groups": {
+          "www.prevas.se": {
+            "issues": [
+              {
+                "test": "pa11y",
+                "text": "<video>-element måste ha undertexter (https://dequeuniversity.com/rules/axe/4.13/video-caption?application=axeAPI) (notis)\n  Kräver manuell granskning: det automatiska testet kunde inte avgöra om detta är ett problem. Låt någon med kompetens inom tillgänglighet kontrollera det.",
+                "rule": "video-caption",
+                "category": "a11y",
+                "severity": "notice",
+                "subIssues": [
+                  {
+                    "test": "pa11y",
+                    "url": "https://www.prevas.se/",
+                    "text": "<video>-element måste ha undertexter (https://dequeuniversity.com/rules/axe/4.13/video-caption?application=axeAPI) (notis)\n  Kräver manuell granskning: det automatiska testet kunde inte avgöra om detta är ett problem. Låt någon med kompetens inom tillgänglighet kontrollera det.",
+                    "rule": "video-caption",
+                    "category": "a11y",
+                    "severity": "notice",
+                    "extra": {
+                      "code": "video-caption",
+                      "type": "error",
+                      "typeCode": 1,
+                      "message": "<video> elements must have captions (https://dequeuniversity.com/rules/axe/4.13/video-caption?application=axeAPI)",
+                      "context": "<video class=\"\" playsinline=\"\" muted=\"\" preload=\"metadata\" poster=\"/images/200.24c82ec8197a2110c70b7b91/1751533604035/thumbnail.webp\" aria-label=\"videoDescription\"><source src=\"/download-streamed...</video>",
+                      "selector": "#svid12_1d612326194d82b988324f80 > div:nth-child(2) > div > video",
+                      "runner": "axe",
+                      "runnerExtras": {
+                        "description": "Ensure <video> elements have captions",
+                        "impact": "critical",
+                        "needsFurtherReview": true,
+                        "help": "<video> elements must have captions",
+                        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/video-caption?application=axeAPI"
+                      }
+                    }
+                  }
+                ]
+              }
+            ],
+            "categories": [
+              "a11y"
+            ],
+            "score": {
+              "overall": 100.0,
+              "a11y": 100
+            }
+          }
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "analysisId": "b20e58905a7f24abd9913d5600e63adf",
+    "userId": "247.32626362373630312d62633465313165662d61366331396164652d3564313562666162",
+    "website": "https://www.prevas.se/",
+    "githubRunId": 47313048050,
+    "status": "completed",
+    "conclusion": "success",
+    "startedAt": "2026-12-04T10:08:20Z",
+    "completedAt": "2026-12-04T10:12:19.107112Z",
+    "durationSeconds": 239,
+    "overallRating": 5.0,
+    "ratingScale": 5,
+    "tests": [
+      18
+    ],
+    "language": "sv",
+    "reportId": "b20e58905a7f24abd9913d5600e63adf",
+    "webperfVersion": null
+  }
+}
