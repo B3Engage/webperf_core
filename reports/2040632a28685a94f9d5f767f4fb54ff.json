@@ -1,0 +1,205 @@
+{
+  "tests": [
+    {
+      "site_id": 0,
+      "type_of_test": 20,
+      "rating": 3.06,
+      "rating_sec": 3.06,
+      "rating_perf": -1.0,
+      "rating_a11y": -1.0,
+      "rating_stand": -1.0,
+      "date": "2026-12-08T09:25:50.421177",
+      "report": "- Ok integritet men borde nog bli bättre.\n",
+      "report_sec": "- HTTPS som standard är bra! ( 5.00 betyg )\r\n- Strict Transport Security är dåligt. ( 1.00 betyg )\r\n- Content Security Policy är dåligt. ( 1.00 betyg )\r\n- Rapportering CSP Certificate Transparency Network Error Logging är bra! ( 5.00 betyg )\r\n- Referrer Policy är inte så bra. ( 2.50 betyg )\r\n- Subresource Integrity SRI är dåligt. ( 1.00 betyg )\r\n- HTTP-headers är ok, men har 1 fel och 0 varning(ar). ( 4.50 betyg )\r\n- Kakor är ok, men har 1 fel och 0 varning(ar). ( 4.50 betyg )\r\n",
+      "report_perf": "",
+      "report_a11y": "",
+      "report_stand": "",
+      "data": {
+        "HTTPS som standard": {
+          "number_of_success": 1,
+          "number_of_alerts": 0,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "wwwovikenergise använder HTTPS som standard"
+        },
+        "Strict Transport Security": {
+          "number_of_success": 0,
+          "number_of_alerts": 1,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "HTTP Strict Transport Security HSTS ej implementerat"
+        },
+        "Content Security Policy": {
+          "number_of_success": 0,
+          "number_of_alerts": 1,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "Content Security Policy-header CSP ej implementerad"
+        },
+        "Rapportering CSP Certificate Transparency Network Error Logging": {
+          "number_of_success": 1,
+          "number_of_alerts": 0,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "Rapporter skickas inte till en tredjepart"
+        },
+        "Referrer Policy": {
+          "number_of_success": 0,
+          "number_of_alerts": 0,
+          "number_of_warnings": 1,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "Referrer Policy not set This means that the default value strict-origin-when-cross-origin is used which leaks the origin domain when making HTTP-HTTP or HTTPS-HTTPS requests to other domains but the referrer is not sent when making requests to less secure destinations -- ie HTTPS-HTTPS"
+        },
+        "Subresource Integrity SRI": {
+          "number_of_success": 0,
+          "number_of_alerts": 1,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "Subresource Integrity SRI ej implementerat men alla resurser laddas över HTTPS"
+        },
+        "HTTP-headers": {
+          "number_of_success": 0,
+          "number_of_alerts": 0,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 1,
+          "number_of_sub_warnings": 0,
+          "more_info": "För att aktivera dessa headers behöver du lägga till dem till din webbserverkonfiguration Detta är normalt en enkel sak Exakt hur du gör det beror på vilken server du använder Denna sida developermozillaorg har konfigurationsexempel för Apache Nginx och IIS"
+        },
+        "Kakor": {
+          "number_of_success": 0,
+          "number_of_alerts": 0,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 1,
+          "number_of_sub_warnings": 0,
+          "more_info": "HttpOnly innebär att kakan endast kan läsas av servern och inte av JavaScript hos klienten Detta kan motverka XSS-attacker cross-site scripting"
+        }
+      }
+    },
+    {
+      "site_id": 0,
+      "type_of_test": 31,
+      "rating": -1.0,
+      "rating_sec": -1.0,
+      "rating_perf": -1.0,
+      "rating_a11y": -1.0,
+      "rating_stand": -1.0,
+      "date": "2026-12-08T09:25:51.176604",
+      "report": "Fel, det gick inte att läsa in den begärda sidan.",
+      "report_sec": "",
+      "report_perf": "",
+      "report_a11y": "",
+      "report_stand": "",
+      "data": {
+        "failed": true
+      }
+    },
+    {
+      "site_id": 0,
+      "type_of_test": -1,
+      "rating": 3.06,
+      "rating_sec": 3.06,
+      "rating_perf": -1.0,
+      "rating_a11y": -1.0,
+      "rating_stand": -1.0,
+      "date": "2026-12-08T09:25:51.176803",
+      "report": "- Ok integritet men borde nog bli bättre.\nFel, det gick inte att läsa in den begärda sidan.",
+      "report_sec": "- HTTPS som standard är bra! ( 5.00 betyg )\r\n- Strict Transport Security är dåligt. ( 1.00 betyg )\r\n- Content Security Policy är dåligt. ( 1.00 betyg )\r\n- Rapportering CSP Certificate Transparency Network Error Logging är bra! ( 5.00 betyg )\r\n- Referrer Policy är inte så bra. ( 2.50 betyg )\r\n- Subresource Integrity SRI är dåligt. ( 1.00 betyg )\r\n- HTTP-headers är ok, men har 1 fel och 0 varning(ar). ( 4.50 betyg )\r\n- Kakor är ok, men har 1 fel och 0 varning(ar). ( 4.50 betyg )\r\n",
+      "report_perf": "",
+      "report_a11y": "",
+      "report_stand": "",
+      "data": {
+        "HTTPS som standard": {
+          "number_of_success": 1,
+          "number_of_alerts": 0,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "wwwovikenergise använder HTTPS som standard"
+        },
+        "Strict Transport Security": {
+          "number_of_success": 0,
+          "number_of_alerts": 1,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "HTTP Strict Transport Security HSTS ej implementerat"
+        },
+        "Content Security Policy": {
+          "number_of_success": 0,
+          "number_of_alerts": 1,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "Content Security Policy-header CSP ej implementerad"
+        },
+        "Rapportering CSP Certificate Transparency Network Error Logging": {
+          "number_of_success": 1,
+          "number_of_alerts": 0,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "Rapporter skickas inte till en tredjepart"
+        },
+        "Referrer Policy": {
+          "number_of_success": 0,
+          "number_of_alerts": 0,
+          "number_of_warnings": 1,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "Referrer Policy not set This means that the default value strict-origin-when-cross-origin is used which leaks the origin domain when making HTTP-HTTP or HTTPS-HTTPS requests to other domains but the referrer is not sent when making requests to less secure destinations -- ie HTTPS-HTTPS"
+        },
+        "Subresource Integrity SRI": {
+          "number_of_success": 0,
+          "number_of_alerts": 1,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 0,
+          "number_of_sub_warnings": 0,
+          "more_info": "Subresource Integrity SRI ej implementerat men alla resurser laddas över HTTPS"
+        },
+        "HTTP-headers": {
+          "number_of_success": 0,
+          "number_of_alerts": 0,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 1,
+          "number_of_sub_warnings": 0,
+          "more_info": "För att aktivera dessa headers behöver du lägga till dem till din webbserverkonfiguration Detta är normalt en enkel sak Exakt hur du gör det beror på vilken server du använder Denna sida developermozillaorg har konfigurationsexempel för Apache Nginx och IIS"
+        },
+        "Kakor": {
+          "number_of_success": 0,
+          "number_of_alerts": 0,
+          "number_of_warnings": 0,
+          "number_of_sub_alerts": 1,
+          "number_of_sub_warnings": 0,
+          "more_info": "HttpOnly innebär att kakan endast kan läsas av servern och inte av JavaScript hos klienten Detta kan motverka XSS-attacker cross-site scripting"
+        },
+        "failed": true
+      }
+    }
+  ],
+  "metadata": {
+    "analysisId": "2040632a28685a94f9d5f767f4fb54ff",
+    "userId": "247.66393165666330332d62366538313165662d61366331396164652d3564313562666162",
+    "website": "https://www.ovikenergi.se/",
+    "githubRunId": 48028496277,
+    "status": "completed",
+    "conclusion": "success",
+    "startedAt": "2026-12-08T09:21:13Z",
+    "completedAt": "2026-12-08T09:25:52.669225Z",
+    "durationSeconds": 279,
+    "overallRating": 3.06,
+    "ratingScale": 5,
+    "tests": [
+      31,
+      20
+    ],
+    "language": "sv",
+    "reportId": "2040632a28685a94f9d5f767f4fb54ff",
+    "webperfVersion": null
+  }
+}
