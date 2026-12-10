@@ -3,12 +3,12 @@
   "userId": "247.35386362333230312d31636438313165662d61366331396164652d3564313562666162",
   "website": "https://paradisetornskoldsvik.se/",
   "githubRunId": 48498996113,
-  "status": "in_progress",
-  "conclusion": null,
+  "status": "completed",
+  "conclusion": "success",
   "startedAt": "2026-12-10T07:49:43Z",
-  "completedAt": null,
-  "durationSeconds": null,
-  "overallRating": null,
+  "completedAt": "2026-12-10T08:13:38.689261Z",
+  "durationSeconds": 1435,
+  "overallRating": 4.11,
   "ratingScale": 5,
   "tests": [
     9,
@@ -30,6 +30,6 @@
     25
   ],
   "language": "sv",
-  "reportId": null,
-  "webperfVersion": null
+  "reportId": "7921c759f00937a3a8574083fa3d2129",
+  "webperfVersion": "2026.10.2"
 }
